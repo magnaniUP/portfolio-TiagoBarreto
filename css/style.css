@@ -99,7 +99,9 @@ body {
    4. HEADER / MENU
    -------------------------------------------------------------------------- */
 .site-header {
-  position: relative;
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
   background-color: transparent;
   padding-top: var(--header-padding-y);
@@ -300,10 +302,10 @@ body {
    -------------------------------------------------------------------------- */
 .hero-section {
   position: relative;
-  min-height: calc(100vh - 110px);
+  min-height: 100vh;
   display: flex;
   align-items: center;
-  padding-top: 1rem;
+  padding-top: 7.5rem;
   padding-bottom: 0;
   overflow: hidden;
 }
@@ -647,7 +649,7 @@ body {
 /* Ecrãs Portáteis e Notebooks (<= 1024px) */
 @media (max-width: 1024px) {
   .hero-section {
-    padding-top: 1.5rem;
+    padding-top: 7rem;
     padding-bottom: 0;
     min-height: auto;
   }
@@ -686,7 +688,7 @@ body {
 /* Tablets (<= 860px) */
 @media (max-width: 860px) {
   .hero-section {
-    padding-top: 1rem;
+    padding-top: 6rem;
     padding-bottom: 2rem;
     min-height: auto;
   }
