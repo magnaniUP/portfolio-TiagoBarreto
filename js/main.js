@@ -3,10 +3,127 @@
  * Estrutura Vanilla JavaScript Modular e Leve
  */
 
+const IS_ITALIAN = document.documentElement.lang === 'it';
+
+const MODAL_LABELS = IS_ITALIAN
+  ? {
+      client: 'Cliente',
+      year: 'Anno',
+      metrics: 'Risultati & Metriche',
+      category: 'Tipologia',
+      tagsAria: 'Tecnologie e specialità applicate',
+      visitSite: 'Visita il Sito Web',
+      metaTitle: 'Campagna Meta Ads',
+      googleTitle: 'Campagna Google Ads'
+    }
+  : {
+      client: 'Cliente',
+      year: 'Ano',
+      metrics: 'Resultados & Métricas',
+      category: 'Tipologia',
+      tagsAria: 'Tecnologias e especialidades aplicadas',
+      visitSite: 'Aceder ao Website',
+      metaTitle: 'Campanha Meta Ads',
+      googleTitle: 'Campanha Google Ads'
+    };
+
 // ============================================================================
 // BASE DE DADOS DOS PROJETOS DO PORTFÓLIO (Modelos Reais dos Clientes)
 // ============================================================================
-const PORTFOLIO_PROJECTS = {
+const PORTFOLIO_PROJECTS = IS_ITALIAN
+  ? {
+      'detailing-it': {
+        id: 'detailing-it',
+        title: 'Car Detailing',
+        category: 'Sito Italiano di Estetica Auto',
+        badge: 'Car Detailing — Italia',
+        shortDesc: 'Sito Italiano di Estetica Auto',
+        fullDesc: 'Sito web professionale di estetica auto e car detailing sviluppato per il mercato italiano. Interfaccia elegante con presentazione dei servizi di lucidatura tecnica, trattamento nanotecnologico, protezione della vernice e prenotazione diretta.',
+        imageWebp: 'images/project-1-detailing-it.webp',
+        imagePng: 'images/project-1-detailing-it.png',
+        client: 'Pro Detailing Studio',
+        year: '2024',
+        tags: ['Sviluppo Web', 'Estetica Auto', 'UI/UX Premium', 'SEO Locale'],
+        metrics: '+120% di richieste di preventivo | Caricamento ultrarapido su mobile',
+        projectUrl: 'https://magnaniup.github.io/auto-estetica/'
+      },
+      'detailing-es': {
+        id: 'detailing-es',
+        title: 'Detailing Car',
+        category: 'Sito Spagnolo di Car Care',
+        badge: 'Car Care & Detailing — Spagna',
+        shortDesc: 'Sito Spagnolo di Car Care',
+        fullDesc: 'Piattaforma specializzata in servizi di car care e detailing auto ad alta precisione per il mercato spagnolo. Catalogo visivo dei trattamenti auto, lucidatura ceramica e focus sulla conversione qualificata.',
+        imageWebp: 'images/project-2-detailing-es.webp',
+        imagePng: 'images/project-2-detailing-es.png',
+        client: 'A.S. Top Clean Detailing',
+        year: '2024',
+        tags: ['Car Care', 'Alta Conversione', 'Design Moderno', 'Sviluppo Web'],
+        metrics: 'Tasso di conversione del 12,4% | Riduzione sostanziale del costo per lead',
+        projectUrl: 'https://magnaniup.github.io/detailing-car/'
+      },
+      'construcao-pt': {
+        id: 'construcao-pt',
+        title: 'Edilizia & Ristrutturazioni',
+        category: 'Sito Portoghese di Edilizia Civile',
+        badge: 'Edilizia Civile — Portogallo',
+        shortDesc: 'Sito Portoghese di Lavori e Ristrutturazioni',
+        fullDesc: 'Sito web istituzionale e commerciale sviluppato per Veldriva Construções, specialista in lavori e ristrutturazioni nella Grande Lisbona. Galleria dei lavori completati, stima del preventivo e integrazione con campagne Google Ads.',
+        imageWebp: 'images/project-3-construcao-pt.webp',
+        imagePng: 'images/project-3-construcao-pt.png',
+        client: 'Veldriva Construções',
+        year: '2024',
+        tags: ['Edilizia Civile', 'SEO Lisbona', 'Google Ads', 'Acquisizione B2C/B2B'],
+        metrics: '80+ richieste di preventivo/mese | 1° posto nelle ricerche locali',
+        projectUrl: 'https://magnaniup.github.io/construcao-remodelacao/'
+      },
+      'estetica-br': {
+        id: 'estetica-br',
+        title: 'Estetica Professionale',
+        category: 'Sito Brasiliano di Corsi di Estetica',
+        badge: 'Salute & Estetica — Brasile',
+        shortDesc: 'Sito Brasiliano di Corsi e Trattamenti',
+        fullDesc: 'Landing page premium ad alta conversione per corsi e trattamenti di estetica avanzata. Design sofisticato e curato, con testimonianze video, prima/dopo interattivo e flusso di iscrizione ottimizzato.',
+        imageWebp: 'images/project-4-estetica-br.webp',
+        imagePng: 'images/project-4-estetica-br.png',
+        client: 'Amanda Sandole Estética',
+        year: '2024',
+        tags: ['Corsi di Estetica', 'CRO & Vendite', 'Meta Ads', 'Design Sofisticato'],
+        metrics: '+210% di nuove allieve | Ritorno sull’investimento di 4,8x sul traffico',
+        projectUrl: 'https://site-estetica-woad.vercel.app/'
+      },
+      'eletrica-br': {
+        id: 'eletrica-br',
+        title: 'Climatizzazione & Elettrica',
+        category: 'Sito Brasiliano di Climatizzazione',
+        badge: 'Installazione & Manutenzione — Brasile',
+        shortDesc: 'Sito Brasiliano di Servizi Tecnici',
+        fullDesc: 'Sito web aziendale e di generazione lead per impresa di climatizzazione, manutenzione preventiva di condizionatori e impianti elettrici. Canale diretto con il team tecnico e richiesta immediata di sopralluogo.',
+        imageWebp: 'images/project-5-eletrica-br.webp',
+        imagePng: 'images/project-5-eletrica-br.png',
+        client: 'KS Elétrica e Ar-Condicionado',
+        year: '2024',
+        tags: ['Climatizzazione', 'Impianti Elettrici', 'Google Ads', 'Risposta Rapida'],
+        metrics: '+95 chiamate qualificate/mese | Riduzione del 40% del costo per lead',
+        projectUrl: 'https://magnaniup.github.io/Modelo-eletrica/'
+      },
+      'psicologa-br': {
+        id: 'psicologa-br',
+        title: 'Psicologia Clinica',
+        category: 'Sito Brasiliano di Psicologia',
+        badge: 'Salute & Benessere — Brasile',
+        shortDesc: 'Sito Brasiliano di Psicologia Clinica',
+        fullDesc: 'Sito web accogliente e sicuro per studio di psicologia clinica in presenza e online. Struttura progettata per trasmettere empatia, etica e credibilità, facilitando la prenotazione di sedute con privacy garantita.',
+        imageWebp: 'images/project-6-psicologa-br.webp',
+        imagePng: 'images/project-6-psicologa-br.png',
+        client: 'Dott.ssa Mariana Lopes',
+        year: '2024',
+        tags: ['Psicologia Clinica', 'Consulenze Online', 'Etica & Fiducia', 'SEO Organico'],
+        metrics: 'Studio con agenda completa in 60 giorni | +160% di ricerche organiche',
+        projectUrl: 'https://magnaniup.github.io/site-psicologa/'
+      }
+    }
+  : {
   'detailing-it': {
     id: 'detailing-it',
     title: 'Car Detailing',
@@ -189,30 +306,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
       <div class="modal-meta-grid">
         <div class="modal-meta-item">
-          <strong>Cliente</strong>
+          <strong>${MODAL_LABELS.client}</strong>
           <span>${project.client}</span>
         </div>
         <div class="modal-meta-item">
-          <strong>Ano</strong>
+          <strong>${MODAL_LABELS.year}</strong>
           <span>${project.year}</span>
         </div>
         <div class="modal-meta-item">
-          <strong>Resultados & Métricas</strong>
+          <strong>${MODAL_LABELS.metrics}</strong>
           <span>${project.metrics}</span>
         </div>
         <div class="modal-meta-item">
-          <strong>Tipologia</strong>
+          <strong>${MODAL_LABELS.category}</strong>
           <span>${project.category}</span>
         </div>
       </div>
 
-      <div class="modal-tags-list" aria-label="Tecnologias e especialidades aplicadas">
+      <div class="modal-tags-list" aria-label="${MODAL_LABELS.tagsAria}">
         ${project.tags.map(tag => `<span class="modal-tag-pill">${tag}</span>`).join('')}
       </div>
 
       <div class="modal-actions">
         <a href="${project.projectUrl}" class="btn-proj btn-proj-primary" target="_blank" rel="noopener noreferrer">
-          <span>Aceder ao Website</span>
+          <span>${MODAL_LABELS.visitSite}</span>
           <svg class="btn-proj-icon" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M2.5 7h9M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
@@ -372,12 +489,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Logótipos oficiais das plataformas Meta Ads e Google Ads
   const PLATFORM_ICONS = {
-    meta: `<span class="client-icon is-meta" title="Campanha Meta Ads" aria-label="Meta Ads">
+    meta: `<span class="client-icon is-meta" title="${MODAL_LABELS.metaTitle}" aria-label="Meta Ads">
       <svg class="meta-icon" viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
         <path d="M16.08 11.87C14.59 9.42 12.83 7.58 10.72 7.58c-3.22 0-5.58 2.71-5.58 6.46 0 3.8 2.34 6.49 5.58 6.49 2.14 0 3.91-1.86 5.36-4.34l.07-.11.07.11c1.45 2.48 3.22 4.34 5.36 4.34 3.23 0 5.58-2.7 5.58-6.49 0-3.75-2.35-6.46-5.58-6.46-2.11 0-3.87 1.84-5.36 4.27l-.14.23zm-5.36 6.1c-1.86 0-3.26-1.69-3.26-3.92 0-2.19 1.39-3.89 3.26-3.89 1.53 0 2.89 1.58 4.01 3.89-1.14 2.33-2.49 3.92-4.01 3.92zm10.56 0c-1.52 0-2.88-1.59-4.01-3.92 1.12-2.31 2.48-3.89 4.01-3.89 1.86 0 3.26 1.69 3.26 3.89 0 2.23-1.39 3.92-3.26 3.92z" fill="#0081FB"/>
       </svg>
     </span>`,
-    google: `<span class="client-icon is-google" title="Campanha Google Ads" aria-label="Google Ads">
+    google: `<span class="client-icon is-google" title="${MODAL_LABELS.googleTitle}" aria-label="Google Ads">
       <svg class="google-icon" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
         <path d="M4.2 17.85l6.77-11.67c.93-1.63 3.03-2.22 4.67-1.28 1.63.93 2.22 3.03 1.28 4.67l-6.77 11.67c-.93 1.63-3.03 2.22-4.67 1.28-1.63-.93-2.22-3.03-1.28-4.67z" fill="#FBBC04"/>
         <path d="M17.03 4.9l6.77 11.67c.93 1.63.35 3.73-1.28 4.67-1.63.93-3.73.35-4.67-1.28l-6.77-11.67c-.93-1.63-.35-3.73 1.28-4.67 1.63-.94 3.73-.35 4.67 1.28z" fill="#4285F4"/>

@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Tiago Barreto — Sviluppatore Web &amp; Traffic Manager Meta ADS e Google ADS</title>
+  <meta name="description" content="Specialista in sviluppo web moderno, SEO e strategie di traffico a pagamento (Meta ADS e Google ADS) ad alte prestazioni.">
+  
+  <!-- Favicon com o ícone </> estilizado -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 22' fill='none'><path d='M8.5 3.5L2 11L8.5 18.5' stroke='%23FF6500' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M13.5 20.5L18.5 1.5' stroke='%23FF6500' stroke-width='3' stroke-linecap='round'/><path d='M23.5 3.5L30 11L23.5 18.5' stroke='%23FF6500' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  
+  <!-- Fontes Google: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Folha de estilos principal -->
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+  <!-- Accessibilità: Vai al contenuto principale -->
+  <a href="#main-content" class="skip-link">Vai al contenuto</a>
+
+  <!-- =========================================================================
+       ETAPA 01: HEADER / MENU
+       ========================================================================= -->
+  <header class="site-header" id="header" role="banner">
+    <div class="container header-container">
+      <a href="#" class="logo" aria-label="Tiago Barreto - Home">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 22" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <path d="M8.5 3.5L2 11L8.5 18.5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M13.5 20.5L18.5 1.5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+            <path d="M23.5 3.5L30 11L23.5 18.5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-first">Tiago</span> <span class="logo-last">Barreto</span>
+        </span>
+      </a>
+
+      <!-- Selettore di Lingua: Portoghese (PT) e Italiano (IT) -->
+      <nav class="lang-switcher" aria-label="Seleziona lingua">
+        <a href="index.html" class="lang-btn" hreflang="pt-PT" lang="pt-PT" aria-label="Português (Portugal)" title="Português (PT)">
+          <svg class="lang-flag" width="26" height="18" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect width="9.6" height="16" fill="#006600"/>
+            <rect x="9.6" width="14.4" height="16" fill="#FF0000"/>
+            <circle cx="9.6" cy="8" r="3.2" fill="#FFCC00"/>
+            <circle cx="9.6" cy="8" r="2.1" fill="#FFFFFF" stroke="#003399" stroke-width="0.6"/>
+          </svg>
+        </a>
+        <a href="it.html" class="lang-btn is-active" hreflang="it" lang="it" aria-label="Italiano" title="Italiano (IT)" aria-current="page">
+          <svg class="lang-flag" width="26" height="18" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect width="8" height="16" fill="#009246"/>
+            <rect x="8" width="8" height="16" fill="#FFFFFF"/>
+            <rect x="16" width="8" height="16" fill="#CE2B37"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       CONTENUTO PRINCIPALE
+       ========================================================================= -->
+  <main id="main-content">
+    <!-- =======================================================================
+         ETAPA 02: HERO SECTION
+         ======================================================================= -->
+    <section class="hero-section" id="hero" aria-label="Presentazione di Tiago Barreto">
+      <div class="hero-bg-fx" aria-hidden="true">
+        <div class="hero-glow-radial"></div>
+        <svg class="hero-lines-svg" viewBox="0 0 700 500" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="heroLineGrad1" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#FF6500" stop-opacity="0"/>
+              <stop offset="45%" stop-color="#FF7A00" stop-opacity="0.55"/>
+              <stop offset="75%" stop-color="#FF6500" stop-opacity="0.25"/>
+              <stop offset="100%" stop-color="#FF6500" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="heroLineGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#FF6500" stop-opacity="0"/>
+              <stop offset="30%" stop-color="#FF6500" stop-opacity="0.7"/>
+              <stop offset="70%" stop-color="#FF7A00" stop-opacity="0.4"/>
+              <stop offset="100%" stop-color="#FF6500" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <line x1="80" y1="500" x2="580" y2="0" stroke="url(#heroLineGrad1)" stroke-width="1.2"/>
+          <line x1="160" y1="500" x2="660" y2="0" stroke="url(#heroLineGrad2)" stroke-width="1.8"/>
+          <line x1="240" y1="500" x2="740" y2="0" stroke="url(#heroLineGrad1)" stroke-width="1"/>
+          <line x1="320" y1="500" x2="820" y2="0" stroke="url(#heroLineGrad2)" stroke-width="1.6"/>
+          <line x1="420" y1="500" x2="920" y2="0" stroke="url(#heroLineGrad1)" stroke-width="1.2"/>
+          <line x1="10" y1="420" x2="430" y2="0" stroke="url(#heroLineGrad1)" stroke-width="1" stroke-dasharray="6 8"/>
+        </svg>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="hero-intro">Ciao, sono</span>
+          <h1 class="hero-headline">
+            <span class="headline-first">Tiago</span> <span class="headline-last">Barreto</span>
+          </h1>
+          <h2 class="hero-subtitle">Sviluppatore Web &amp; Traffic Manager Meta ADS e Google ADS</h2>
+          <p class="hero-description">
+            Sviluppo siti web moderni, ottimizzati e ad alte prestazioni, con SEO e strategie di traffico a pagamento per far crescere il tuo business.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">
+              <span>Vedi Portfolio</span>
+              <svg class="btn-icon" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <path d="M3.33 8h9.34M8.67 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-tech-stack" aria-label="Piattaforme e Tecnologie utilizzate">
+            <!-- WordPress -->
+            <div class="tech-item" title="WordPress">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="tech-svg tech-wp" aria-hidden="true" focusable="false">
+                <path d="M12 2C6.477 2 2 6.477 2 12c0 5.524 4.477 10 10 10 5.522 0 10-4.476 10-10 0-5.523-4.478-10-10-10zm0 1.25c4.832 0 8.75 3.918 8.75 8.75 0 2.05-.71 3.935-1.9 5.43L14.305 5.04c.48-.025.96-.04 1.445-.04.75 0 1.5.05 2.25.14v-.89H12zm-8.75 8.75c0-1.84.56-3.55 1.52-4.975L9.36 19.54c-3.61-1.39-6.11-4.89-6.11-8.79zm8.75 8.75c-1.33 0-2.58-.33-3.69-.91l4.03-11.71 4.14 11.35c-1.38.81-2.92 1.27-4.48 1.27zm1.18-13.06l3.75 10.27c1.55-1.55 2.52-3.66 2.52-5.96 0-1.42-.37-2.75-1.02-3.92-.05-.08-.09-.17-.14-.25-.37-.58-.8-1.1-1.28-1.56-.37-.36-.78-.67-1.21-.93-.52-.32-1.09-.56-1.68-.71-.24-.06-.49-.1-.74-.14l-.2.9z"/>
+              </svg>
+            </div>
+            <!-- Intelligenza Artificiale (AI Chip) -->
+            <div class="tech-item" title="Intelligenza Artificiale">
+              <svg viewBox="0 0 28 28" fill="none" class="tech-svg tech-ai" aria-hidden="true" focusable="false">
+                <rect x="4.5" y="4.5" width="19" height="19" rx="4.5" stroke="currentColor" stroke-width="1.8"/>
+                <line x1="9.5" y1="1.5" x2="9.5" y2="4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="18.5" y1="1.5" x2="18.5" y2="4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="9.5" y1="23.5" x2="9.5" y2="26.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="18.5" y1="23.5" x2="18.5" y2="26.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="1.5" y1="9.5" x2="4.5" y2="9.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="1.5" y1="18.5" x2="4.5" y2="18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="23.5" y1="9.5" x2="26.5" y2="9.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="23.5" y1="18.5" x2="26.5" y2="18.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <text x="14" y="17.2" text-anchor="middle" fill="currentColor" font-size="9.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">AI</text>
+              </svg>
+            </div>
+            <!-- Meta Ads -->
+            <div class="tech-item" title="Meta Ads">
+              <svg viewBox="0 0 32 24" fill="none" class="tech-svg tech-meta" aria-hidden="true" focusable="false">
+                <path d="M16.08 11.87C14.59 9.42 12.83 7.58 10.72 7.58c-3.22 0-5.58 2.71-5.58 6.46 0 3.8 2.34 6.49 5.58 6.49 2.14 0 3.91-1.86 5.36-4.34l.07-.11.07.11c1.45 2.48 3.22 4.34 5.36 4.34 3.23 0 5.58-2.7 5.58-6.49 0-3.75-2.35-6.46-5.58-6.46-2.11 0-3.87 1.84-5.36 4.27l-.14.23zm-5.36 6.1c-1.86 0-3.26-1.69-3.26-3.92 0-2.19 1.39-3.89 3.26-3.89 1.53 0 2.89 1.58 4.01 3.89-1.14 2.33-2.49 3.92-4.01 3.92zm10.56 0c-1.52 0-2.88-1.59-4.01-3.92 1.12-2.31 2.48-3.89 4.01-3.89 1.86 0 3.26 1.69 3.26 3.89 0 2.23-1.39 3.92-3.26 3.92z" fill="#0081FB"/>
+              </svg>
+            </div>
+            <!-- Google Ads -->
+            <div class="tech-item" title="Google Ads">
+              <svg viewBox="0 0 28 28" fill="none" class="tech-svg tech-gads" aria-hidden="true" focusable="false">
+                <path d="M4.2 17.85l6.77-11.67c.93-1.63 3.03-2.22 4.67-1.28 1.63.93 2.22 3.03 1.28 4.67l-6.77 11.67c-.93 1.63-3.03 2.22-4.67 1.28-1.63-.93-2.22-3.03-1.28-4.67z" fill="#FBBC04"/>
+                <path d="M17.03 4.9l6.77 11.67c.93 1.63.35 3.73-1.28 4.67-1.63.93-3.73.35-4.67-1.28l-6.77-11.67c-.93-1.63-.35-3.73 1.28-4.67 1.63-.94 3.73-.35 4.67 1.28z" fill="#4285F4"/>
+                <circle cx="7.58" cy="20.42" r="3.5" fill="#34A853"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <div class="hero-diamond" aria-hidden="true"></div>
+            <picture>
+              <source srcset="images/hero-person.webp" type="image/webp">
+              <img src="images/hero-person.png" alt="Fotografia di Tiago Barreto — Sviluppatore Web & Traffic Manager Meta ADS e Google ADS" class="hero-image" width="492" height="512" fetchpriority="high">
+            </picture>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         ETAPA 03: SEZIONE CHI SONO
+         ======================================================================= -->
+    <section class="about-section" id="chi-sono" aria-labelledby="about-title">
+      <div class="about-bg-fx" aria-hidden="true">
+        <div class="about-glow-radial"></div>
+        <svg class="about-lines-svg" viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="aboutLineGrad1" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#FF6500" stop-opacity="0"/>
+              <stop offset="40%" stop-color="#FF7A00" stop-opacity="0.4"/>
+              <stop offset="70%" stop-color="#FF6500" stop-opacity="0.2"/>
+              <stop offset="100%" stop-color="#FF6500" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="aboutLineGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#FF6500" stop-opacity="0"/>
+              <stop offset="30%" stop-color="#FF6500" stop-opacity="0.6"/>
+              <stop offset="65%" stop-color="#FF7A00" stop-opacity="0.3"/>
+              <stop offset="100%" stop-color="#FF6500" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <line x1="-50" y1="400" x2="350" y2="0" stroke="url(#aboutLineGrad1)" stroke-width="1.2"/>
+          <line x1="20" y1="400" x2="420" y2="0" stroke="url(#aboutLineGrad2)" stroke-width="1.6"/>
+          <line x1="90" y1="400" x2="490" y2="0" stroke="url(#aboutLineGrad1)" stroke-width="1"/>
+          <line x1="160" y1="400" x2="560" y2="0" stroke="url(#aboutLineGrad2)" stroke-width="1.4"/>
+          <line x1="-120" y1="350" x2="220" y2="0" stroke="url(#aboutLineGrad1)" stroke-width="1" stroke-dasharray="6 8"/>
+        </svg>
+      </div>
+
+      <div class="container about-container">
+        <div class="about-visual">
+          <div class="about-card">
+            <div class="about-card-glow" aria-hidden="true"></div>
+            <picture>
+              <source srcset="images/about-person.webp" type="image/webp">
+              <img src="images/about-person.png" alt="Fotografia di Tiago Barreto — Specialista in marketing digitale e intelligenza artificiale" class="about-image" width="512" height="512" loading="lazy">
+            </picture>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="about-tag">CHI SONO</span>
+          <h2 class="about-title" id="about-title">Trasformare Idee in Risultati Digitali</h2>
+          <p class="about-description">
+            Sono specialista in marketing digitale, con focus su soluzioni basate su Intelligenza Artificiale per automatizzare processi, migliorare i risultati e creare esperienze digitali ad alte prestazioni.
+          </p>
+
+          <div class="about-specialties">
+            <ul class="specialties-col" role="list">
+              <li class="specialty-item">
+                <span class="specialty-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                    <circle cx="10" cy="10" r="8.5" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M6.2 10.2L8.8 12.8L14 7.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="specialty-text">Creazione di Siti con IA e WordPress</span>
+              </li>
+              <li class="specialty-item">
+                <span class="specialty-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                    <circle cx="10" cy="10" r="8.5" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M6.2 10.2L8.8 12.8L14 7.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="specialty-text">SEO e Marketing Digitale</span>
+              </li>
+              <li class="specialty-item">
+                <span class="specialty-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                    <circle cx="10" cy="10" r="8.5" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M6.2 10.2L8.8 12.8L14 7.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="specialty-text">Traffico a Pagamento (Google &amp; Meta)</span>
+              </li>
+            </ul>
+
+            <ul class="specialties-col" role="list">
+              <li class="specialty-item">
+                <span class="specialty-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                    <circle cx="10" cy="10" r="8.5" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M6.2 10.2L8.8 12.8L14 7.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="specialty-text">Performance e Risultati</span>
+              </li>
+              <li class="specialty-item">
+                <span class="specialty-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                    <circle cx="10" cy="10" r="8.5" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M6.2 10.2L8.8 12.8L14 7.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="specialty-text">Automazione dei Processi</span>
+              </li>
+              <li class="specialty-item">
+                <span class="specialty-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                    <circle cx="10" cy="10" r="8.5" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M6.2 10.2L8.8 12.8L14 7.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="specialty-text">Soluzioni Personalizzate</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         ETAPA 04: COMPETENZE / COSA FACCIO
+         ======================================================================= -->
+    <section class="comp-section" id="competenze" aria-labelledby="comp-title">
+      <div class="container comp-container">
+        <div class="comp-header">
+          <span class="comp-tag">COMPETENZE</span>
+          <h2 class="comp-title" id="comp-title">Cosa faccio</h2>
+        </div>
+
+        <div class="comp-grid">
+          <!-- CARD 01: Sviluppo Web -->
+          <article class="comp-card" aria-labelledby="comp-card-1-title">
+            <div class="comp-icon-wrapper" aria-hidden="true">
+              <svg viewBox="0 0 36 28" fill="none" class="comp-icon" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M9.5 4.5L2 14L9.5 23.5" stroke="#FF6500" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M15.5 25.5L20.5 2.5" stroke="#FF6500" stroke-width="3" stroke-linecap="round"/>
+                <path d="M26.5 4.5L34 14L26.5 23.5" stroke="#FF6500" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="comp-card-title" id="comp-card-1-title">Sviluppo Web</h3>
+            <p class="comp-card-desc">Siti moderni, veloci e responsive.</p>
+          </article>
+
+          <!-- CARD 02: SEO -->
+          <article class="comp-card" aria-labelledby="comp-card-2-title">
+            <div class="comp-icon-wrapper" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" class="comp-icon" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <circle cx="14" cy="14" r="8" stroke="#FF6500" stroke-width="2.5"/>
+                <path d="M20 20L28 28" stroke="#FF6500" stroke-width="2.8" stroke-linecap="round"/>
+                <circle cx="14" cy="14" r="3" stroke="#FF6500" stroke-width="1.8"/>
+              </svg>
+            </div>
+            <h3 class="comp-card-title" id="comp-card-2-title">SEO</h3>
+            <p class="comp-card-desc">Ottimizza il tuo sito per apparire su Google.</p>
+          </article>
+
+          <!-- CARD 03: Meta Ads -->
+          <article class="comp-card" aria-labelledby="comp-card-3-title">
+            <div class="comp-icon-wrapper" aria-hidden="true">
+              <svg viewBox="0 0 32 24" fill="none" class="comp-icon" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M16.08 11.87C14.59 9.42 12.83 7.58 10.72 7.58c-3.22 0-5.58 2.71-5.58 6.46 0 3.8 2.34 6.49 5.58 6.49 2.14 0 3.91-1.86 5.36-4.34l.07-.11.07.11c1.45 2.48 3.22 4.34 5.36 4.34 3.23 0 5.58-2.7 5.58-6.49 0-3.75-2.35-6.46-5.58-6.46-2.11 0-3.87 1.84-5.36 4.27l-.14.23zm-5.36 6.1c-1.86 0-3.26-1.69-3.26-3.92 0-2.19 1.39-3.89 3.26-3.89 1.53 0 2.89 1.58 4.01 3.89-1.14 2.33-2.49 3.92-4.01 3.92zm10.56 0c-1.52 0-2.88-1.59-4.01-3.92 1.12-2.31 2.48-3.89 4.01-3.89 1.86 0 3.26 1.69 3.26 3.89 0 2.23-1.39 3.92-3.26 3.92z" fill="#0081FB"/>
+              </svg>
+            </div>
+            <h3 class="comp-card-title" id="comp-card-3-title">Meta Ads</h3>
+            <p class="comp-card-desc">Campagne su Facebook e Instagram per generare più conversioni.</p>
+          </article>
+
+          <!-- CARD 04: Google Ads -->
+          <article class="comp-card" aria-labelledby="comp-card-4-title">
+            <div class="comp-icon-wrapper" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none" class="comp-icon" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                <path d="M4.2 17.85l6.77-11.67c.93-1.63 3.03-2.22 4.67-1.28 1.63.93 2.22 3.03 1.28 4.67l-6.77 11.67c-.93 1.63-3.03 2.22-4.67 1.28-1.63-.93-2.22-3.03-1.28-4.67z" fill="#FBBC04"/>
+                <path d="M17.03 4.9l6.77 11.67c.93 1.63.35 3.73-1.28 4.67-1.63.93-3.73.35-4.67-1.28l-6.77-11.67c-.93-1.63-.35-3.73 1.28-4.67 1.63-.94 3.73-.35 4.67 1.28z" fill="#4285F4"/>
+                <circle cx="7.58" cy="20.42" r="3.5" fill="#34A853"/>
+              </svg>
+            </div>
+            <h3 class="comp-card-title" id="comp-card-4-title">Google Ads</h3>
+            <p class="comp-card-desc">Annunci strategici su Google per attrarre clienti qualificati.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         ETAPA 05: PORTFOLIO / PROGETTI CHE GENERANO RISULTATI
+         ======================================================================= -->
+    <section class="portfolio-section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container portfolio-container">
+        <div class="portfolio-header">
+          <span class="portfolio-tag">PORTFOLIO</span>
+          <h2 class="portfolio-title" id="portfolio-title">Progetti che Generano Risultati</h2>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- CARD 01: Car Detailing (Sito Italiano) -->
+          <article class="portfolio-card" data-project-id="detailing-it" aria-labelledby="proj-1-title">
+            <div class="portfolio-image-wrapper">
+              <picture>
+                <source srcset="images/project-1-detailing-it.webp" type="image/webp">
+                <img src="images/project-1-detailing-it.png" alt="Sito Web Pro Detailing — Estetica Auto e Lucidatura Professionale in Italia" class="portfolio-image" width="800" height="480" loading="lazy">
+              </picture>
+              <div class="portfolio-image-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="portfolio-card-content">
+              <h3 class="portfolio-card-title" id="proj-1-title">Car Detailing</h3>
+              <p class="portfolio-card-desc">Sito Italiano di Estetica Auto</p>
+              <div class="portfolio-card-actions">
+                <a href="https://magnaniup.github.io/auto-estetica/" target="_blank" rel="noopener noreferrer" class="btn-proj btn-proj-primary" data-action="view" data-project-id="detailing-it" aria-label="Vedi progetto Car Detailing Sito Italiano">
+                  <span>Vedi Progetto</span>
+                  <svg class="btn-proj-icon" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <path d="M2.5 7h9M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 02: Detailing Car (Sito Spagnolo) -->
+          <article class="portfolio-card" data-project-id="detailing-es" aria-labelledby="proj-2-title">
+            <div class="portfolio-image-wrapper">
+              <picture>
+                <source srcset="images/project-2-detailing-es.webp" type="image/webp">
+                <img src="images/project-2-detailing-es.png" alt="Sito Web A.S. Top Clean — Car Care & Detailing in Spagna" class="portfolio-image" width="800" height="480" loading="lazy">
+              </picture>
+              <div class="portfolio-image-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="portfolio-card-content">
+              <h3 class="portfolio-card-title" id="proj-2-title">Detailing Car</h3>
+              <p class="portfolio-card-desc">Sito Spagnolo di Car Care</p>
+              <div class="portfolio-card-actions">
+                <a href="https://magnaniup.github.io/detailing-car/" target="_blank" rel="noopener noreferrer" class="btn-proj btn-proj-primary" data-action="view" data-project-id="detailing-es" aria-label="Vedi progetto Detailing Car Sito Spagnolo">
+                  <span>Vedi Progetto</span>
+                  <svg class="btn-proj-icon" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <path d="M2.5 7h9M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 03: Edilizia & Ristrutturazioni (Sito Portoghese) -->
+          <article class="portfolio-card" data-project-id="construcao-pt" aria-labelledby="proj-3-title">
+            <div class="portfolio-image-wrapper">
+              <picture>
+                <source srcset="images/project-3-construcao-pt.webp" type="image/webp">
+                <img src="images/project-3-construcao-pt.png" alt="Sito Web Veldriva Construções — Edilizia e Ristrutturazioni a Lisbona" class="portfolio-image" width="800" height="480" loading="lazy">
+              </picture>
+              <div class="portfolio-image-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="portfolio-card-content">
+              <h3 class="portfolio-card-title" id="proj-3-title">Edilizia &amp; Ristrutturazioni</h3>
+              <p class="portfolio-card-desc">Sito Portoghese di Lavori e Ristrutturazioni</p>
+              <div class="portfolio-card-actions">
+                <a href="https://magnaniup.github.io/construcao-remodelacao/" target="_blank" rel="noopener noreferrer" class="btn-proj btn-proj-primary" data-action="view" data-project-id="construcao-pt" aria-label="Vedi progetto Edilizia e Ristrutturazioni Sito Portoghese">
+                  <span>Vedi Progetto</span>
+                  <svg class="btn-proj-icon" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <path d="M2.5 7h9M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 04: Estetica Professionale (Sito Brasiliano) -->
+          <article class="portfolio-card" data-project-id="estetica-br" aria-labelledby="proj-4-title">
+            <div class="portfolio-image-wrapper">
+              <picture>
+                <source srcset="images/project-4-estetica-br.webp" type="image/webp">
+                <img src="images/project-4-estetica-br.png" alt="Landing page Amanda Sandole — Corsi e Trattamenti di Estetica in Brasile" class="portfolio-image" width="800" height="480" loading="lazy">
+              </picture>
+              <div class="portfolio-image-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="portfolio-card-content">
+              <h3 class="portfolio-card-title" id="proj-4-title">Estetica Professionale</h3>
+              <p class="portfolio-card-desc">Sito Brasiliano di Corsi e Trattamenti</p>
+              <div class="portfolio-card-actions">
+                <a href="https://site-estetica-woad.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-proj btn-proj-primary" data-action="view" data-project-id="estetica-br" aria-label="Vedi progetto Estetica Professionale Sito Brasiliano">
+                  <span>Vedi Progetto</span>
+                  <svg class="btn-proj-icon" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <path d="M2.5 7h9M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 05: Climatizzazione & Elettrica (Sito Brasiliano) -->
+          <article class="portfolio-card" data-project-id="eletrica-br" aria-labelledby="proj-5-title">
+            <div class="portfolio-image-wrapper">
+              <picture>
+                <source srcset="images/project-5-eletrica-br.webp" type="image/webp">
+                <img src="images/project-5-eletrica-br.png" alt="Sito Web KS Elétrica e Climatização — Aria Condizionata e Servizi Elettrici" class="portfolio-image" width="800" height="480" loading="lazy">
+              </picture>
+              <div class="portfolio-image-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="portfolio-card-content">
+              <h3 class="portfolio-card-title" id="proj-5-title">Climatizzazione &amp; Elettrica</h3>
+              <p class="portfolio-card-desc">Sito Brasiliano di Servizi Tecnici</p>
+              <div class="portfolio-card-actions">
+                <a href="https://magnaniup.github.io/Modelo-eletrica/" target="_blank" rel="noopener noreferrer" class="btn-proj btn-proj-primary" data-action="view" data-project-id="eletrica-br" aria-label="Vedi progetto Climatizzazione ed Elettrica Sito Brasiliano">
+                  <span>Vedi Progetto</span>
+                  <svg class="btn-proj-icon" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <path d="M2.5 7h9M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 06: Psicologia Clinica (Sito Brasiliano) -->
+          <article class="portfolio-card" data-project-id="psicologa-br" aria-labelledby="proj-6-title">
+            <div class="portfolio-image-wrapper">
+              <picture>
+                <source srcset="images/project-6-psicologa-br.webp" type="image/webp">
+                <img src="images/project-6-psicologa-br.png" alt="Sito Web Dott.ssa Mariana Lopes — Psicologia Clinica e Consulenza Online" class="portfolio-image" width="800" height="480" loading="lazy">
+              </picture>
+              <div class="portfolio-image-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="portfolio-card-content">
+              <h3 class="portfolio-card-title" id="proj-6-title">Psicologia Clinica</h3>
+              <p class="portfolio-card-desc">Sito Brasiliano di Psicologia Clinica</p>
+              <div class="portfolio-card-actions">
+                <a href="https://magnaniup.github.io/site-psicologa/" target="_blank" rel="noopener noreferrer" class="btn-proj btn-proj-primary" data-action="view" data-project-id="psicologa-br" aria-label="Vedi progetto Psicologia Clinica Sito Brasiliano">
+                  <span>Vedi Progetto</span>
+                  <svg class="btn-proj-icon" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <path d="M2.5 7h9M7.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Indicatori dello Slider su Mobile -->
+        <div class="portfolio-slider-dots" id="portfolio-slider-dots" aria-label="Navigazione dei progetti su dispositivi mobili">
+          <button type="button" class="slider-dot is-active" data-slide-index="0" aria-label="Vai al progetto 1"></button>
+          <button type="button" class="slider-dot" data-slide-index="1" aria-label="Vai al progetto 2"></button>
+          <button type="button" class="slider-dot" data-slide-index="2" aria-label="Vai al progetto 3"></button>
+          <button type="button" class="slider-dot" data-slide-index="3" aria-label="Vai al progetto 4"></button>
+          <button type="button" class="slider-dot" data-slide-index="4" aria-label="Vai al progetto 5"></button>
+          <button type="button" class="slider-dot" data-slide-index="5" aria-label="Vai al progetto 6"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         ETAPA 06: TRAFFICO A PAGAMENTO
+         ======================================================================= -->
+    <section class="traffic-section" id="traffico-a-pagamento" aria-labelledby="traffic-title">
+      <div class="container traffic-container">
+        <div class="traffic-header">
+          <div class="traffic-header-text">
+            <span class="traffic-tag">TRAFFICO A PAGAMENTO</span>
+            <h2 class="traffic-title" id="traffic-title">Campagne realizzate per aziende in Brasile</h2>
+          </div>
+          <div class="traffic-badge" aria-label="Periodo delle metriche: Risultati di 1 mese">
+            <svg class="traffic-badge-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <rect x="2.5" y="3.5" width="15" height="14" rx="2.5" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M2.5 7.5h15M6.5 2v3M13.5 2v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <span>Risultati di 1 mese</span>
+          </div>
+        </div>
+
+        <div class="traffic-dashboard">
+          <div class="traffic-table-scroll" tabindex="0" role="region" aria-label="Tabella dei risultati del traffico a pagamento">
+            <table class="traffic-table">
+              <thead>
+                <tr>
+                  <th scope="col" class="th-project">
+                    <span class="th-desktop">Progetto / Cliente <span class="th-arrow" aria-hidden="true">→</span></span>
+                    <span class="th-mobile">Cliente</span>
+                  </th>
+                  <th scope="col" class="th-center th-result">
+                    <span class="th-desktop">Conversione / Risultato</span>
+                    <span class="th-mobile">Risultato</span>
+                  </th>
+                  <th scope="col" class="th-center th-ctr">CTR</th>
+                  <th scope="col" class="th-center th-impressions">
+                    <span class="th-desktop">Impressioni</span>
+                    <span class="th-mobile">Impr.</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="traffic-table-body">
+                <tr>
+                  <td>
+                    <div class="client-cell">
+                      <span class="client-icon is-meta" title="Campagna Meta Ads" aria-label="Meta Ads">
+                        <svg class="meta-icon" viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                          <path d="M16.08 11.87C14.59 9.42 12.83 7.58 10.72 7.58c-3.22 0-5.58 2.71-5.58 6.46 0 3.8 2.34 6.49 5.58 6.49 2.14 0 3.91-1.86 5.36-4.34l.07-.11.07.11c1.45 2.48 3.22 4.34 5.36 4.34 3.23 0 5.58-2.7 5.58-6.49 0-3.75-2.35-6.46-5.58-6.46-2.11 0-3.87 1.84-5.36 4.27l-.14.23zm-5.36 6.1c-1.86 0-3.26-1.69-3.26-3.92 0-2.19 1.39-3.89 3.26-3.89 1.53 0 2.89 1.58 4.01 3.89-1.14 2.33-2.49 3.92-4.01 3.92zm10.56 0c-1.52 0-2.88-1.59-4.01-3.92 1.12-2.31 2.48-3.89 4.01-3.89 1.86 0 3.26 1.69 3.26 3.89 0 2.23-1.39 3.92-3.26 3.92z" fill="#0081FB"/>
+                        </svg>
+                      </span>
+                      <span>Hair Dhábila</span>
+                    </div>
+                  </td>
+                  <td class="td-center">
+                    <span class="metric-val">64</span> <span class="metric-unit">conversazioni</span>
+                  </td>
+                  <td class="td-center metric-val">2,18%</td>
+                  <td class="td-center metric-val">8.438</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="client-cell">
+                      <span class="client-icon is-meta" title="Campagna Meta Ads" aria-label="Meta Ads">
+                        <svg class="meta-icon" viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                          <path d="M16.08 11.87C14.59 9.42 12.83 7.58 10.72 7.58c-3.22 0-5.58 2.71-5.58 6.46 0 3.8 2.34 6.49 5.58 6.49 2.14 0 3.91-1.86 5.36-4.34l.07-.11.07.11c1.45 2.48 3.22 4.34 5.36 4.34 3.23 0 5.58-2.7 5.58-6.49 0-3.75-2.35-6.46-5.58-6.46-2.11 0-3.87 1.84-5.36 4.27l-.14.23zm-5.36 6.1c-1.86 0-3.26-1.69-3.26-3.92 0-2.19 1.39-3.89 3.26-3.89 1.53 0 2.89 1.58 4.01 3.89-1.14 2.33-2.49 3.92-4.01 3.92zm10.56 0c-1.52 0-2.88-1.59-4.01-3.92 1.12-2.31 2.48-3.89 4.01-3.89 1.86 0 3.26 1.69 3.26 3.89 0 2.23-1.39 3.92-3.26 3.92z" fill="#0081FB"/>
+                        </svg>
+                      </span>
+                      <span>RC Hair</span>
+                    </div>
+                  </td>
+                  <td class="td-center">
+                    <span class="metric-val">52</span> <span class="metric-unit">conversazioni</span>
+                  </td>
+                  <td class="td-center metric-val">2,51%</td>
+                  <td class="td-center metric-val">6.240</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="client-cell">
+                      <span class="client-icon is-meta" title="Campagna Meta Ads" aria-label="Meta Ads">
+                        <svg class="meta-icon" viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                          <path d="M16.08 11.87C14.59 9.42 12.83 7.58 10.72 7.58c-3.22 0-5.58 2.71-5.58 6.46 0 3.8 2.34 6.49 5.58 6.49 2.14 0 3.91-1.86 5.36-4.34l.07-.11.07.11c1.45 2.48 3.22 4.34 5.36 4.34 3.23 0 5.58-2.7 5.58-6.49 0-3.75-2.35-6.46-5.58-6.46-2.11 0-3.87 1.84-5.36 4.27l-.14.23zm-5.36 6.1c-1.86 0-3.26-1.69-3.26-3.92 0-2.19 1.39-3.89 3.26-3.89 1.53 0 2.89 1.58 4.01 3.89-1.14 2.33-2.49 3.92-4.01 3.92zm10.56 0c-1.52 0-2.88-1.59-4.01-3.92 1.12-2.31 2.48-3.89 4.01-3.89 1.86 0 3.26 1.69 3.26 3.89 0 2.23-1.39 3.92-3.26 3.92z" fill="#0081FB"/>
+                        </svg>
+                      </span>
+                      <span>Rosana Paiva Hair</span>
+                    </div>
+                  </td>
+                  <td class="td-center">
+                    <span class="metric-val">19</span> <span class="metric-unit">conversazioni</span>
+                  </td>
+                  <td class="td-center metric-val">3,00%</td>
+                  <td class="td-center metric-val">2.180</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="client-cell">
+                      <span class="client-icon is-meta" title="Campagna Meta Ads" aria-label="Meta Ads">
+                        <svg class="meta-icon" viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                          <path d="M16.08 11.87C14.59 9.42 12.83 7.58 10.72 7.58c-3.22 0-5.58 2.71-5.58 6.46 0 3.8 2.34 6.49 5.58 6.49 2.14 0 3.91-1.86 5.36-4.34l.07-.11.07.11c1.45 2.48 3.22 4.34 5.36 4.34 3.23 0 5.58-2.7 5.58-6.49 0-3.75-2.35-6.46-5.58-6.46-2.11 0-3.87 1.84-5.36 4.27l-.14.23zm-5.36 6.1c-1.86 0-3.26-1.69-3.26-3.92 0-2.19 1.39-3.89 3.26-3.89 1.53 0 2.89 1.58 4.01 3.89-1.14 2.33-2.49 3.92-4.01 3.92zm10.56 0c-1.52 0-2.88-1.59-4.01-3.92 1.12-2.31 2.48-3.89 4.01-3.89 1.86 0 3.26 1.69 3.26 3.89 0 2.23-1.39 3.92-3.26 3.92z" fill="#0081FB"/>
+                        </svg>
+                      </span>
+                      <span>Jair do Gás</span>
+                    </div>
+                  </td>
+                  <td class="td-center">
+                    <span class="metric-val">122</span> <span class="metric-unit">conversazioni</span>
+                  </td>
+                  <td class="td-center metric-val">1,23%</td>
+                  <td class="td-center metric-val">26.450</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="client-cell">
+                      <span class="client-icon is-google" title="Campagna Google Ads" aria-label="Google Ads">
+                        <svg class="google-icon" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                          <path d="M4.2 17.85l6.77-11.67c.93-1.63 3.03-2.22 4.67-1.28 1.63.93 2.22 3.03 1.28 4.67l-6.77 11.67c-.93 1.63-3.03 2.22-4.67 1.28-1.63-.93-2.22-3.03-1.28-4.67z" fill="#FBBC04"/>
+                          <path d="M17.03 4.9l6.77 11.67c.93 1.63.35 3.73-1.28 4.67-1.63.93-3.73.35-4.67-1.28l-6.77-11.67c-.93-1.63-.35-3.73 1.28-4.67 1.63-.94 3.73-.35 4.67 1.28z" fill="#4285F4"/>
+                          <circle cx="7.58" cy="20.42" r="3.5" fill="#34A853"/>
+                        </svg>
+                      </span>
+                      <span>Gás Londrina</span>
+                    </div>
+                  </td>
+                  <td class="td-center">
+                    <span class="metric-val">55</span> <span class="metric-unit">chiamate</span>
+                  </td>
+                  <td class="td-center metric-val">7,85%</td>
+                  <td class="td-center metric-val">4.567</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="client-cell">
+                      <span class="client-icon is-meta" title="Campagna Meta Ads" aria-label="Meta Ads">
+                        <svg class="meta-icon" viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                          <path d="M16.08 11.87C14.59 9.42 12.83 7.58 10.72 7.58c-3.22 0-5.58 2.71-5.58 6.46 0 3.8 2.34 6.49 5.58 6.49 2.14 0 3.91-1.86 5.36-4.34l.07-.11.07.11c1.45 2.48 3.22 4.34 5.36 4.34 3.23 0 5.58-2.7 5.58-6.49 0-3.75-2.35-6.46-5.58-6.46-2.11 0-3.87 1.84-5.36 4.27l-.14.23zm-5.36 6.1c-1.86 0-3.26-1.69-3.26-3.92 0-2.19 1.39-3.89 3.26-3.89 1.53 0 2.89 1.58 4.01 3.89-1.14 2.33-2.49 3.92-4.01 3.92zm10.56 0c-1.52 0-2.88-1.59-4.01-3.92 1.12-2.31 2.48-3.89 4.01-3.89 1.86 0 3.26 1.69 3.26 3.89 0 2.23-1.39 3.92-3.26 3.92z" fill="#0081FB"/>
+                        </svg>
+                      </span>
+                      <span>Setebare</span>
+                    </div>
+                  </td>
+                  <td class="td-center">
+                    <span class="metric-val">22</span> <span class="metric-unit">conversazioni</span>
+                  </td>
+                  <td class="td-center metric-val">1,42%</td>
+                  <td class="td-center metric-val">4.380</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="client-cell">
+                      <span class="client-icon is-meta" title="Campagna Meta Ads" aria-label="Meta Ads">
+                        <svg class="meta-icon" viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                          <path d="M16.08 11.87C14.59 9.42 12.83 7.58 10.72 7.58c-3.22 0-5.58 2.71-5.58 6.46 0 3.8 2.34 6.49 5.58 6.49 2.14 0 3.91-1.86 5.36-4.34l.07-.11.07.11c1.45 2.48 3.22 4.34 5.36 4.34 3.23 0 5.58-2.7 5.58-6.49 0-3.75-2.35-6.46-5.58-6.46-2.11 0-3.87 1.84-5.36 4.27l-.14.23zm-5.36 6.1c-1.86 0-3.26-1.69-3.26-3.92 0-2.19 1.39-3.89 3.26-3.89 1.53 0 2.89 1.58 4.01 3.89-1.14 2.33-2.49 3.92-4.01 3.92zm10.56 0c-1.52 0-2.88-1.59-4.01-3.92 1.12-2.31 2.48-3.89 4.01-3.89 1.86 0 3.26 1.69 3.26 3.89 0 2.23-1.39 3.92-3.26 3.92z" fill="#0081FB"/>
+                        </svg>
+                      </span>
+                      <span>RC Studio</span>
+                    </div>
+                  </td>
+                  <td class="td-center">
+                    <span class="metric-val">691</span> <span class="metric-unit">clic</span>
+                  </td>
+                  <td class="td-center metric-val">5,69%</td>
+                  <td class="td-center metric-val">12.144</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="traffic-chart-visual" aria-hidden="true">
+            <div class="chart-glow-bg"></div>
+            <svg class="chart-trend-arrow" viewBox="0 0 160 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 100 C 50 88, 90 52, 146 12" stroke="#FF6500" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M124 12 H 146 V 34" stroke="#FF6500" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div class="chart-bars-wrap">
+              <span class="chart-bar bar-1"></span>
+              <span class="chart-bar bar-2"></span>
+              <span class="chart-bar bar-3"></span>
+              <span class="chart-bar bar-4"></span>
+              <span class="chart-bar bar-5"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         MODAL DETTAGLI DEL PROGETTO
+         ======================================================================= -->
+    <div class="project-modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" aria-hidden="true">
+      <div class="project-modal-dialog">
+        <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Chiudi finestra dei dettagli">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="modal-body" id="modal-body-content">
+          <!-- Contenuto dinamico iniettato via JavaScript -->
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
